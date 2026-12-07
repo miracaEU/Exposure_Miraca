@@ -1,4 +1,4 @@
-# Exposure database
+# Exposure Database
 
 Exposure data for critical infrastructure (CI) assets is one of the first steps in conducting a Climate Risk Assessment. There are multiple ways to access information on critical infrastructure. For country-level assessments, government and public agencies generally publish datasets on roads, railways, and power networks. These datasets often provide high accuracy, comprehensive attributes, and consistent data. However, access to certain information or specific infrastructure assets may be limited.
 
