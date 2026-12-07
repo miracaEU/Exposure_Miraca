@@ -15,7 +15,7 @@ OpenStreetMap is a globally collaborative geographic database that is free to ac
 
 ## Accessing and downloading OSM data
 
-[OSMnx](https://osmnx.readthedocs.io/en/stable/) is a Python package to allows to easily download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap (Boeing et a., 2025).
+[OSMnx](https://osmnx.readthedocs.io/en/stable/) is a Python package that allows to easily download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap (Boeing et a., 2025).
 
 
 ## References
